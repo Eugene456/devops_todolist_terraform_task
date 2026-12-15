@@ -11,6 +11,14 @@ resource "azurerm_network_interface" "main" {
   }
 }
 
+resource "azurerm_ssh_public_key" "main" {
+  name                = "linuxboxsshkey"
+  resource_group_name = var.resource_group_name
+  location            = var.location
+  public_key          = var.ssh_key_public
+}
+
+
 resource "azurerm_linux_virtual_machine" "main" {
   name                            = var.vm_name
   location                        = var.location
@@ -22,7 +30,7 @@ resource "azurerm_linux_virtual_machine" "main" {
 
   admin_ssh_key {
     username   = var.admin_username
-    public_key = var.ssh_key_public
+    public_key = azurerm_ssh_public_key.main.public_key
   }
 
   # Uncomment this line to delete the OS disk automatically when deleting the VM

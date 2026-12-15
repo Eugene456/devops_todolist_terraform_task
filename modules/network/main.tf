@@ -1,19 +1,20 @@
 resource "azurerm_virtual_network" "main" {
-  name                = "vnet"
-  address_space       = ["10.0.0.0/16"]
+  name                = var.virtual_network_name
+  address_space       = [var.vnet_address_prefix]
   location            = var.location
   resource_group_name = var.resource_group_name
 }
 
 resource "azurerm_subnet" "internal" {
-  name                 = "default"
+  name                 = var.subnet_name
   resource_group_name  = var.resource_group_name
   virtual_network_name = azurerm_virtual_network.main.name
-  address_prefixes     = ["10.0.0.0/24"]
+  address_prefixes     = [var.subnet_address_prefix]
+
 }
 
 resource "azurerm_public_ip" "example" {
-  name                = "linuxboxpip"
+  name                = var.public_ip_address_name
   location            = var.location
   resource_group_name = var.resource_group_name
   allocation_method   = "Static"
@@ -22,7 +23,7 @@ resource "azurerm_public_ip" "example" {
 }
 
 resource "azurerm_network_security_group" "example" {
-  name                = "defaultnsg"
+  name                = var.network_security_group_name
   location            = var.location
   resource_group_name = var.resource_group_name
 
