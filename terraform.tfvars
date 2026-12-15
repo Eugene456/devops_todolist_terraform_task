@@ -1,0 +1,17 @@
+subscription_id     = "f2bcd5b2-6d12-4169-822b-9b6292b85b51"
+location            = "westus2"
+resource_group_name = "yevhenii-res-group"
+
+virtual_network_name        = "vnet"
+vnet_address_prefix         = "10.0.0.0/16"
+subnet_name                 = "default"
+subnet_address_prefix       = "10.0.0.0/24"
+network_security_group_name = "defaultnsg"
+public_ip_address_name      = "linuxboxpip"
+
+vm_name              = "matebox"
+vm_size              = "Standard_E2bs_v5"
+dns_label            = "matetask"
+admin_username       = "azureuser"
+storage_account_name = "yevhenii789app"
+ssh_key_public       = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQDGgC6aai+oLZOMSkMoDKnROLWVaeV0TJ9QQktX0AclsOwIeqA3QyqATZnnzUC/A5Neq9e+xxeLNTI/DR3veR10E9RvVIfCO5Xa3Q+2kOlj8kXOE2stIHJB6PqJNg63RIeXKJMqZmpoOk/vq7ouWZMKNIKrlaZmhTgS2tHugalko7/3+AjAEqhIQM7EMASIOM9uem0sFgY9J1J/k8Y3OFg7BUuzQ2ifg/WPbggsGUZNS73dM0FgousF5JeIiKetuV2HrXbcojMewqJRiHgQKF8m5hZ1CMOo/7IfRVLgrrjXsuB3Vfulo+b+1pVpkCrNwtP+bJv5UxRLuCYMvNZa2m2G79OtQjw5KXrWHOehcILhnsm+mshP6v11aO9dfpkarfl449jWtMSdd2YYUXK3oFerQMY3AzJR5aYpMBlQoynmDqJtB1IM6o0hROdTkW3rPfEvZsSwR8hxW2vOMzf9nEffXZx7LN6DbCBthUN+oTv6d+d2qNEXQvUgVrdjhbVnmacSWjnG5Jnrzqb4x9gdgN1A2pxLBphRzQ+pIc/POV35T/WEYw4Msic+Ge0/SOsc6ZpDN7Cs2XjGV0VEe3Wc58DpfAvKTlm15qajfj5+TZMY16rElesZd0jXjHf0JKZLX8P5f8XY6ajyo/mGKzAVn//j22dFiNVWY1T35dRdzs6Eqw== user@DESKTOP-2FG1J63"
